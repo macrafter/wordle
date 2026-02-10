@@ -129,7 +129,6 @@ books
 boost
 booth
 boots
-booty
 bored
 bound
 boxed
@@ -153,14 +152,12 @@ brook
 brown
 bruce
 brush
-bryan
 bucks
 buddy
 build
 built
 bunch
 bunny
-burke
 burns
 burst
 buses
@@ -236,7 +233,6 @@ color
 combo
 comes
 comic
-condo
 congo
 coral
 corps
@@ -478,7 +474,6 @@ haven
 heads
 heard
 heart
-heath
 heavy
 hello
 helps
@@ -576,7 +571,6 @@ light
 liked
 likes
 limit
-linda
 lined
 lines
 links
@@ -598,7 +592,6 @@ logos
 looks
 loops
 loose
-lopez
 lotus
 loved
 lover
@@ -655,7 +648,6 @@ modem
 modes
 money
 month
-moore
 moral
 moses
 motel
@@ -671,7 +663,6 @@ music
 nails
 named
 names
-nancy
 nasty
 naval
 needs
@@ -699,7 +690,6 @@ ocean
 offer
 often
 older
-olive
 omega
 onion
 opens
@@ -821,7 +811,6 @@ renew
 reply
 reset
 retro
-rhode
 rider
 rides
 ridge
@@ -851,7 +840,6 @@ ruled
 rules
 rural
 safer
-sagem
 saint
 salad
 salem
@@ -872,7 +860,6 @@ scene
 scoop
 scope
 score
-scott
 scout
 screw
 scuba
@@ -960,7 +947,6 @@ speed
 spell
 spend
 spent
-sperm
 spice
 spies
 spine
@@ -1047,7 +1033,6 @@ thick
 thing
 think
 third
-thong
 those
 three
 throw
@@ -1107,7 +1092,6 @@ turns
 twice
 twins
 twist
-tyler
 types
 ultra
 uncle
@@ -1209,4 +1193,3 @@ youth
 zones
 zebra
 zesty
-
